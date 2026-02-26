@@ -1,3 +1,3 @@
-# Mi respositorio demo
+# Mi repositorio demo
 
 Mi repositorio de prueba
